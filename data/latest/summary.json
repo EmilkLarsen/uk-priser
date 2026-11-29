@@ -1,16 +1,16 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "total_rows": 43819,
  "chains": {
   "screwfix_uk": {
    "error": "HTTPError: HTTP Error 405: Not Allowed"
   },
   "wickes_uk": {
-   "products": 36581,
+   "products": 30470,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 2,
-   "seconds": 2530.2
+   "expired": 0,
+   "seconds": 18001.2
   }
  }
 }
