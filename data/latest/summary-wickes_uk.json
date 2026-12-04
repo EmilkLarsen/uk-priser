@@ -2,11 +2,11 @@
  "date": "2026-12-03",
  "chains": {
   "wickes_uk": {
-   "products": 36450,
+   "products": 29342,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 9,
-   "seconds": 7953.6
+   "expired": 0,
+   "seconds": 18001.8
   }
  }
 }
