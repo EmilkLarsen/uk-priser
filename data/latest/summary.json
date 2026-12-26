@@ -2,12 +2,12 @@
  "date": "2026-12-26",
  "total_rows": 43950,
  "chains": {
+  "screwfix_uk": {
+   "error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "wickes_uk": {
    "error": "collapse guard: 0 rows vs 36806 before",
    "kept_previous": true
-  },
-  "screwfix_uk": {
-   "error": "HTTPError: HTTP Error 405: Not Allowed"
   }
  }
 }
